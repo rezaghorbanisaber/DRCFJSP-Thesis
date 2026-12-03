@@ -1,17 +1,5 @@
 # DRCFJSP: benchmark instances, solver outputs and detailed results
 
-This repository contains the benchmark instances, all solver output files and the detailed results of the computational experiments of
-
-> R. Ghorbani Saber. PhD thesis, Ghent University, Chapter 3: *Dual Resource Constrained Flexible Job Shop Scheduling Problem* (Section 3.4).
-
-The chapter is based on the paper
-
-> R. Ghorbani Saber, P. Leyman, E.-H. Aghezzaf. *A Benders Decomposition-Based Hybrid Approach to the Dual Resource Constrained Flexible Job Shop Scheduling Problem.*
-
-The thesis studies the dual resource constrained flexible job shop scheduling problem (DRCFJSP). Each operation must be assigned to an eligible machine and a qualified operator, and it must be sequenced on both resources so that the makespan is minimized.
-
-The source code is not included in this repository.
-
 ## Contents
 
 | Path | Content |

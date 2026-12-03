@@ -1,0 +1,81 @@
+This is the output of Heuristic Solver for Dual resource constrained flexible job shop Scheduling Problem.
+Input file is: wfjsp5_1.txt
+Method: LBBD_CP
+Seed: 1
+Number of Jobs: 10
+Number of Operations: 62
+Number of Machines: 5
+Number of Operators: 5
+CPU Time: 3601.05
+obj: 621
+Best found lower bound:573
+Solver gap (best found lower bound and upper bound difference): Not known
+
+
+Final Solution:
+Job	Machine	Operator	Operation	Start Time	Finish Time
+0	3	2	0	0	78
+0	2	1	1	78	107
+0	4	3	2	113	164
+0	2	1	3	164	263
+0	2	2	4	279	354
+0	0	1	5	404	459
+0	3	2	6	503	587
+0	3	2	7	587	620
+1	4	4	8	0	38
+1	4	3	9	75	113
+1	3	0	10	159	171
+1	0	2	11	200	218
+1	2	1	12	263	279
+1	4	3	13	279	322
+2	0	1	14	279	334
+2	0	1	15	334	383
+2	0	1	16	383	404
+2	1	0	17	489	498
+3	0	1	18	107	158
+3	0	2	19	158	200
+3	1	4	20	208	307
+3	4	3	21	324	418
+3	4	4	22	418	472
+3	4	4	23	472	548
+3	4	4	24	548	562
+3	1	4	25	565	600
+3	0	1	26	601	621
+4	2	0	27	0	21
+4	1	0	28	21	66
+4	3	0	29	78	159
+4	1	4	30	170	208
+4	0	2	31	219	277
+4	3	0	32	320	413
+4	4	3	33	562	605
+5	1	1	34	2	17
+5	2	1	35	21	63
+5	0	2	36	78	104
+5	2	2	37	126	156
+5	4	3	38	164	234
+5	3	0	39	261	320
+6	4	4	40	38	68
+6	3	0	41	171	261
+6	1	0	42	462	489
+6	2	0	43	503	556
+6	1	4	44	600	611
+7	2	1	45	64	78
+7	0	3	46	459	537
+7	1	0	47	556	565
+7	2	0	48	566	575
+7	2	0	49	575	619
+8	0	3	50	0	75
+8	2	2	51	107	122
+8	2	2	52	354	410
+8	1	0	53	413	462
+8	3	1	54	462	503
+8	1	1	55	503	546
+9	1	4	56	68	170
+9	4	3	57	234	272
+9	1	4	58	307	410
+9	2	2	59	410	480
+9	2	2	60	480	503
+9	0	1	61	546	601
+
+
+Solution History:

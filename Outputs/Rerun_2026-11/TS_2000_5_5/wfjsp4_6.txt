@@ -1,0 +1,76 @@
+This is the output of the TS experiments (TSExperiments.cpp) for the DRCFJSP.
+Input file is: wfjsp4_6.txt
+Method: S_2000_5_5
+Seed: 1
+Time limit: 300
+Number of Jobs: 10
+Number of Operations: 30
+Number of Machines: 5
+Number of Operators: 5
+CPU Time: 2.5159
+obj: 364
+Best found lower bound:0
+Initial makespan: 476
+Solution check: feasible
+Method info: iterations=21335 candidates=1191631 evaluated=0 differ=0 aspirations=0 tabuFallback=0 reclassified=0 class1=11486 class2=593 class3=4458 class4=4798 class5=0 diagSamples=213 diagMoves=78595 diagLBPlusGreater=1257 diagUBImproving=1473 diagNS3ToNS5=15 tInit=0.000171449 tSelect=0.207679
+
+
+Final Solution:
+Job	Machine	Operator	Operation	Start Time	Finish Time
+0	4	0	0	42	116
+0	3	4	1	116	157
+0	1	1	2	162	224
+1	4	0	3	212	254
+1	3	3	4	254	343
+2	2	2	5	170	258
+2	4	2	6	336	364
+3	1	1	7	0	27
+3	2	2	8	85	170
+3	0	4	9	170	183
+3	2	0	10	268	364
+4	3	3	11	0	79
+4	4	2	12	304	336
+5	0	4	13	0	36
+5	1	1	14	36	96
+5	4	0	15	116	212
+5	1	1	16	224	304
+6	2	2	17	0	85
+6	3	4	18	85	113
+6	4	2	19	258	304
+6	0	4	20	304	358
+7	4	0	21	0	42
+7	0	3	22	79	168
+7	3	3	23	168	249
+7	1	1	24	304	361
+8	0	4	25	36	74
+8	0	4	26	183	215
+8	2	0	27	258	268
+9	1	1	28	96	162
+9	0	4	29	215	300
+
+
+Solution History:
+476	0.000171449
+470	0.000318778
+443	0.000458987
+441	0.000598236
+439	0.000734545
+437	0.000878503
+424	0.00103354
+418	0.00115802
+416	0.00127919
+407	0.00501799
+400	0.00554163
+399	0.0056612
+394	0.00627692
+393	0.00749241
+392	0.00761516
+391	0.0080372
+385	0.0282745
+384	0.0285483
+383	0.0287605
+378	0.0846096
+376	0.093506
+375	0.0984916
+367	0.104986
+364	0.942787

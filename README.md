@@ -8,8 +8,6 @@ The chapter is based on the paper
 
 > R. Ghorbani Saber, P. Leyman, E.-H. Aghezzaf. *A Benders Decomposition-Based Hybrid Approach to the Dual Resource Constrained Flexible Job Shop Scheduling Problem.*
 
-The CP model and the four LBBD variants were rerun for the thesis with 8 working cores per run, and the standalone tabu search configurations were rerun with 1 core, so the numbers differ from those of the paper.
-
 The thesis studies the dual resource constrained flexible job shop scheduling problem (DRCFJSP). Each operation must be assigned to an eligible machine and a qualified operator, and it must be sequenced on both resources so that the makespan is minimized.
 
 The source code is not included in this repository.
